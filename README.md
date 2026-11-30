@@ -1,2 +1,2 @@
 # stargazers-log
-Premier repo
+Premier repo sur Git
